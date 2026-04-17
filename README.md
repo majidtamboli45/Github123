@@ -1,4 +1,4 @@
-GitHub 1:- 
+GitHub Practical :- 1
 
 git config --global user.name "majidtamboli45"
 
@@ -10,66 +10,130 @@ cd P1
 
 git init
 
-echo "# First Practical Implementation"> README.md
+echo "# First Practical Implementation" > README.md
 
 touch .gitignore
 
-git commit -m "First Commit"
-
 git add .
 
-git commit -m "First Commit : add . (all)"
-
-git remote add origin https://github.com/majidtamboli45/P1.git
+git commit -m "Initial commit"
 
 git branch -M main
 
-git branch -m main
+git remote add origin https://github.com/majidtamboli45/P1.git
 
 git push -u origin main
+
+touch script.py
+
+nano script.py
+
+git add .
+
+git commit -m "Added Python script file"
+
+git push
 
 git remote -v
 
 
-____________________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 
 
-GitHub 2:-
+
+
+Github Practical 2 :-  
 
 git config --global user.name "majidtamboli45"
- 
+
 git config --global user.email "majidtamboli45@gmail.com"
 
-cd P1
+
+mkdir Practical2
+
+cd Practical2
+
 
 git init
 
-git checkout main
-
-git pull origin main
-
-git checkout -b "majid"
-
-ls
-
-git branch
 
 nano sample.txt
 
-cat sample.txt
 
 git add sample.txt
 
-git commit -m "New updates"
+git commit -m "Initial commit"
 
-git push -u origin "majid"
- 
+
+git branch -M main
+
+
+git remote add origin https://github.com/majidtamboli45/Practical2.git
+
+git push -u origin main
+
+
+# Create Feature Branch 1
+git checkout -b feature1
+
+
+nano sample.txt
+
+
+git add sample.txt
+
+git commit -m "Feature1 update"
+
+
+git push -u origin feature1
+
+
 git checkout main
 
-git merge majid
 
-git status
+# Create Feature Branch 2
+git checkout -b feature2
+
+
+nano sample.txt
+
+
+git add sample.txt
+
+git commit -m "Feature2 update"
+
+
+git push -u origin feature2
+
+
+git checkout main
+
+
+# Merge feature1 into main
+git merge feature1
+
 
 git push origin main
 
-cat sample.txt
+
+# Merge feature2 into main (CONFLICT OCCURS HERE)
+git merge feature2
+
+
+# Resolve Conflict Here
+nano sample.txt
+
+
+git add sample.txt
+
+git commit -m "Resolved merge conflict"
+
+
+git push origin main
+
+
+git branch
+
+git status
+
+git log --oneline
