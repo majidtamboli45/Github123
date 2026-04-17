@@ -2,7 +2,7 @@ GitHub 1:-
 
 git config --global user.name "majidtamboli45"
 
-get config --global user.email "majidtamboli45@gmail.com"
+git config --global user.email "majidtamboli45@gmail.com"
 
 mkdir P1
 
