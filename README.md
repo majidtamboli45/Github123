@@ -1,4 +1,4 @@
-GitHub Practical :- 1
+# GitHub Practical :- 1
 
 git config --global user.name "majidtamboli45"
 
