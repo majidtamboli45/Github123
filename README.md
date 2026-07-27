@@ -57,7 +57,7 @@ git init
 
 nano sample.txt
 
-
+\\
 git add sample.txt
 
 git commit -m "Initial commit"
