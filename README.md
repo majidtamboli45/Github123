@@ -53,9 +53,7 @@ mkdir Practical2
 
 cd Practical2
 
-
 git init
-
 
 nano sample.txt
 
